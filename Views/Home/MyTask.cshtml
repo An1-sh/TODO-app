@@ -1,0 +1,29 @@
+﻿@model List<TodoApp.Models.TasksList>
+
+   
+
+<h1 class="mt-5 mb-3 text-primary">My Task Lists</h1>
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">Task</th>
+            <th scope="col">Description</th>
+            <th scope="col">Status</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var list in Model)
+        {
+            <tr>
+                <td>@list.Task</td>
+                <td>@list.Description</td>
+                <td>@list.Status</td>
+                <td><a href="/Home/Privacy?id=@list.Id">Edit</a></td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
